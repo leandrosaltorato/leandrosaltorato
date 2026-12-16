@@ -20,7 +20,7 @@ I like learning by building: most of what lives here started as practical projec
   <tr><td><b>Languages</b></td><td>JavaScript &nbsp;/&nbsp; TypeScript &nbsp;/&nbsp; Dart &nbsp;/&nbsp; SQL &nbsp;/&nbsp; HTML &nbsp;/&nbsp; CSS</td></tr>
   <tr><td><b>Mobile</b></td><td>Flutter</td></tr>
   <tr><td><b>Back-end</b></td><td>Node.js &nbsp;/&nbsp; Express &nbsp;/&nbsp; Prisma &nbsp;/&nbsp; REST APIs &nbsp;/&nbsp; Supabase &nbsp;/&nbsp; Firebase</td></tr>
-  <tr><td><b>Front-end</b></td><td>React &nbsp;/&nbsp; Vite &nbsp;/&nbsp; Tailwind CSS</td></tr>
+  <tr><td><b>Front-end</b></td><td>React &nbsp;/&nbsp; Vite </td></tr>
   <tr><td><b>Databases</b></td><td>PostgreSQL &nbsp;/&nbsp; MySQL</td></tr>
   <tr><td><b>Version control</b></td><td>Git &nbsp;/&nbsp; GitHub</td></tr>
 </table>
