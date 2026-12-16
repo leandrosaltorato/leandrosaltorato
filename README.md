@@ -4,7 +4,7 @@
   <img alt="Leandro Saltorato. Computer Science na FIAP, full-stack e mobile." src="assets/banner-dark.png" width="100%">
 </picture>
 
-Estudante de **Ciência da Computação na FIAP**, desenvolvedor focado em **desenvolvimento full-stack** e **aplicativos mobile com Flutter**.
+Estudante de **Ciência da Computação na FIAP**, desenvolvedor focado em **desenvolvimento back-end** e **aplicativos mobile com Flutter**.
 
 Gosto de aprender construindo: a maior parte do que está aqui nasceu de projetos práticos e de competições como a **WorldSkills**, onde o desafio é entregar um sistema completo em pouco tempo.
 
